@@ -1,0 +1,1 @@
+[Name]:sam,[salary]:50000,[amount]:62500

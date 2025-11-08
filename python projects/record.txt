@@ -1,0 +1,6 @@
+
+[Name]:aditya ,[Salary]:5000,[increment]:5,[time at company]:5
+[Name]:vivaan,[Salary]:347238473294827349827,[increment]:23,[time at company]:59
+[Name]:aditya ,[Salary]:50000,[amount]:51000,[time at company]:1
+[Name]:gori,[Salary]:5000,[amount]:5500,[time at company]:1
+[Name]:aditya ,[Salary]:60000,[amount]:75000,[time at company]:5
